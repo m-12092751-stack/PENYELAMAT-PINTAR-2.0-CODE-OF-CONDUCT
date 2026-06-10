@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PENYELAMAT PINTAR 2.0 : CODE OF CONDUCT</title>
+    <!-- Tailwind CSS untuk reka bentuk premium -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google untuk getaran digital futuristik -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        .font-digital {
+            font-family: 'Orbitron', sans-serif;
+        }
+        .neon-border {
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.5), inset 0 0 15px rgba(59, 130, 246, 0.2);
+        }
+        .neon-border-green {
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.5), inset 0 0 15px rgba(16, 185, 129, 0.2);
+        }
+        .neon-border-red {
+            box-shadow: 0 0 15px rgba(239, 68, 68, 0.5), inset 0 0 15px rgba(239, 68, 68, 0.2);
+        }
+        .neon-border-purple {
+            box-shadow: 0 0 15px rgba(168, 85, 247, 0.5), inset 0 0 15px rgba(168, 85, 247, 0.2);
+        }
+        .neon-text-cyan {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.8);
+        }
+        .neon-text-green {
+            text-shadow: 0 0 10px rgba(16, 185, 129, 0.8);
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+            transform: scale(1.02);
+        }
+        /* Efek Grid Siber di Latar Belakang */
+        .cyber-grid {
+            background-image: linear-gradient(rgba(18, 24, 38, 0.95) 2px, transparent 2px),
+                              linear-gradient(90deg, rgba(18, 24, 38, 0.95) 2px, transparent 2px);
+            background-size: 40px 40px;
+            background-color: #080c14;
+        }
+        /* Animasi ringkas untuk kad komik */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="cyber-grid min-h-screen flex flex-col justify-between selection:bg-cyan-500 selection:text-black">
+
+    <!-- HEADER / STATUS BAR -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-md p-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center border border-cyan-500/50 animate-pulse">
+                    <span class="text-2xl">🧠</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold font-digital tracking-wider text-cyan-400">PENYELAMAT PINTAR 2.0 : CODE OF CONDUCT</h1>
+                    <p class="text-xs text-slate-400">Pembelajaran Pintar & Pendidikan Digital Masa Hadapan</p>
+                </div>
+            </div>
+            
+            <!-- Kawalan Audio & Tahap Info -->
+            <div class="flex flex-wrap items-center gap-4">
+                <!-- Butang Muzik Latar Belakang -->
+                <button onclick="toggleMusic()" id="btn-music" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-digital flex items-center gap-2 transition duration-300">
+                    <span id="music-icon">🔇</span> <span id="music-text">PASANG MUZIK</span>
+                </button>
+
+                <div id="progression-bar" class="flex gap-2 items-center text-xs md:text-sm">
+                    <span class="text-slate-400">Progres:</span>
+                    <span id="badge-l1" class="px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-705 font-digital">TAHAP 1</span>
+                    <span class="text-slate-600">➔</span>
+                    <span id="badge-l2" class="px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-707 font-digital">TAHAP 2</span>
+                    <span class="text-slate-600">➔</span>
+                    <span id="badge-l3" class="px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-709 font-digital">TAHAP 3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- KANDUNGAN UTAMA / AREA PERMAINAN -->
+    <main class="flex-grow max-w-6xl w-full mx-auto p-4 flex flex-col justify-center items-center">
+        
+        <!-- ================= INTRO SCREEN ================= -->
+        <section id="screen-intro" class="w-full max-w-2xl bg-slate-900/90 border border-slate-700 rounded-2xl p-6 md:p-10 neon-border text-center flex flex-col items-center gap-6">
+            <div class="relative w-32 h-32 mb-2">
+                <!-- Avatar Aiman Virtual -->
+                <div class="absolute inset-0 rounded-full bg-cyan-500/20 border-2 border-cyan-400 animate-ping"></div>
+                <div class="relative w-32 h-32 rounded-full border-4 border-cyan-500 overflow-hidden bg-slate-800 flex items-center justify-center text-6xl">
+                    👦🏻
+                </div>
+            </div>
+            <h2 class="text-3xl md:text-4xl font-black font-digital text-cyan-400 tracking-wide neon-text-cyan">AIMAN TERPERANGKAP!</h2>
+            
+            <!-- Deskripsi diringkaskan mengikut permintaan -->
+            <div class="bg-slate-950/80 p-6 rounded-xl border border-slate-800 text-left w-full space-y-4">
+                <span class="text-cyan-400 font-bold font-digital text-center block border-b border-slate-800 pb-2">AKTIVITI YANG PERLU DIHADAPI:</span>
+                
+                <div class="flex items-start gap-3">
+                    <span class="px-2 py-1 bg-emerald-500/20 text-emerald-400 font-digital rounded text-xs">TAHAP 1</span>
+                    <div>
+                        <strong class="text-slate-200 block text-sm">Operasi Penambahan & Penolakan</strong>
+                        <span class="text-xs text-slate-400">Menyambung kabel rangkaian Smartboard secara betul.</span>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <span class="px-2 py-1 bg-blue-500/20 text-blue-400 font-digital rounded text-xs">TAHAP 2</span>
+                    <div>
+                        <strong class="text-slate-200 block text-sm">Operasi Pendaraban & Pembahagian</strong>
+                        <span class="text-xs text-slate-400">Nyahkodkan kod pemprosesan matriks kuasa makmal robotik.</span>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <span class="px-2 py-1 bg-rose-500/20 text-rose-400 font-digital rounded text-xs">TAHAP 3</span>
+                    <div>
+                        <strong class="text-slate-200 block text-sm">Operasi Algebra Asas</strong>
+                        <span class="text-xs text-slate-400">Pertempuran siber "Space Invaders" menentang virus firewall komputer utama.</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button onclick="startGame()" class="glow-button w-full sm:w-auto px-10 py-4 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold font-digital text-xl rounded-xl transition duration-300 transform tracking-widest flex items-center justify-center gap-3">
+                MULAKAN MISI PENYELAMATAN 🚀
+            </button>
+        </section>
+
+        <!-- ================= TAHAP 1: ESCAPE ROOM (MUDAH - TAMBAH & TOLAK) ================= -->
+        <section id="screen-level1" class="hidden w-full max-w-4xl bg-slate-900/90 border border-emerald-500/30 rounded-2xl p-6 neon-border-green flex flex-col gap-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-slate-800 pb-4">
+                <div>
+                    <span class="text-xs bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full font-digital border border-emerald-500/30">TAHAP 1: PENAMBAHAN & PENOLAKAN RANGKAIAN</span>
+                    <h2 class="text-2xl font-bold font-digital text-emerald-400 mt-2">SAMBUNGKAN KABEL SMARTBOARD</h2>
+                </div>
+                <!-- Countdown Timer L1 -->
+                <div class="flex items-center gap-3 mt-2 md:mt-0 bg-slate-950 px-4 py-2 rounded-xl border border-rose-500/30">
+                    <span class="text-rose-500 text-xl animate-pulse">⏱️</span>
+                    <span class="text-slate-400 text-sm font-digital">MASA TINGGAL: <span id="timer-l1" class="text-rose-500 font-bold text-lg">35</span>s</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Sebelah Kiri: Soalan/Soket -->
+                <div class="space-y-4">
+                    <h3 class="text-sm font-digital text-emerald-400 tracking-wider">SOKET PERSAMAAN SMARTBOARD:</h3>
+                    
+                    <!-- Soket 1 -->
+                    <div id="socket-s1" onclick="connectToSocket('s1')" class="p-4 bg-slate-950/80 border border-slate-700 hover:border-emerald-500/50 rounded-xl transition cursor-pointer flex justify-between items-center">
+                        <div class="flex items-center gap-3">
+                            <span id="icon-s1" class="text-xl">⚪</span>
+                            <div>
+                                <span class="text-xs text-slate-500 block font-digital">SOKET DATA ALPHA</span>
+                                <span id="formula-s1" class="text-lg font-bold text-slate-200 font-digital">Menjana data...</span>
+                            </div>
+                        </div>
+                        <span id="val-s1" class="px-4 py-1.5 bg-slate-900 border border-slate-800 text-slate-500 rounded-lg font-digital">KOSONG</span>
+                    </div>
+
+                    <!-- Soket 2 -->
+                    <div id="socket-s2" onclick="connectToSocket('s2')" class="p-4 bg-slate-950/80 border border-slate-700 hover:border-emerald-500/50 rounded-xl transition cursor-pointer flex justify-between items-center">
+                        <div class="flex items-center gap-3">
+                            <span id="icon-s2" class="text-xl">⚪</span>
+                            <div>
+                                <span class="text-xs text-slate-500 block font-digital">SOKET DATA BETA</span>
+                                <span id="formula-s2" class="text-lg font-bold text-slate-200 font-digital">Menjana data...</span>
+                            </div>
+                        </div>
+                        <span id="val-s2" class="px-4 py-1.5 bg-slate-900 border border-slate-800 text-slate-500 rounded-lg font-digital">KOSONG</span>
+                    </div>
+
+                    <!-- Soket 3 -->
+                    <div id="socket-s3" onclick="connectToSocket('s3')" class="p-4 bg-slate-950/80 border border-slate-700 hover:border-emerald-500/50 rounded-xl transition cursor-pointer flex justify-between items-center">
+                        <div class="flex items-center gap-3">
+                            <span id="icon-s3" class="text-xl">⚪</span>
+                            <div>
+                                <span class="text-xs text-slate-500 block font-digital">SOKET DATA GAMMA</span>
+                                <span id="formula-s3" class="text-lg font-bold text-slate-200 font-digital">Menjana data...</span>
+                            </div>
+                        </div>
+                        <span id="val-s3" class="px-4 py-1.5 bg-slate-900 border border-slate-800 text-slate-500 rounded-lg font-digital">KOSONG</span>
+                    </div>
+                </div>
+
+                <!-- Sebelah Kanan: Kad Jawapan -->
+                <div class="bg-slate-950 p-5 rounded-xl border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-sm font-digital text-emerald-400 tracking-wider mb-3">KAD TENAGA JAWAPAN (Sila pilih):</h3>
+                        <!-- Container Kad Jawapan Rawak -->
+                        <div id="l1-cards-container" class="grid grid-cols-3 gap-3">
+                            <!-- Kad akan dijana secara dinamik melalui JS -->
+                        </div>
+
+                        <!-- Info Pemilihan Semasa -->
+                        <div class="mt-6 p-4 bg-slate-900/50 rounded-xl border border-slate-800 text-center">
+                            <span class="text-xs text-slate-500 block font-digital">NILAI DIPILIH SEKARANG:</span>
+                            <span id="selected-card-display" class="text-2xl font-black font-digital text-emerald-300">TIADA</span>
+                        </div>
+                    </div>
+
+                    <!-- Mesej Bantuan Aiman -->
+                    <div class="mt-6 p-3 bg-slate-900 rounded-lg border border-slate-850 flex items-center gap-3">
+                        <span class="text-2xl">👦🏻</span>
+                        <p id="aiman-feedback-l1" class="text-xs text-slate-300">"Pilih satu nombor di atas dahulu, kemudian klik palam soket di sebelah kiri untuk memasangnya!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Butang Tahap Seterusnya -->
+            <div class="text-center pt-4 border-t border-slate-800">
+                <button id="btn-next-l2" disabled onclick="transitionToLevel2()" class="w-full py-4 bg-slate-800 text-slate-500 font-digital font-bold rounded-xl cursor-not-allowed transition duration-300">
+                    PINTU TAHAP 1 TERKUNCI (0/3)
+                </button>
+            </div>
+        </section>
+
+        <!-- ================= TAHAP 2: ROBOTIC LAB (SEDERHANA - DARAB & BAHAGI) ================= -->
+        <section id="screen-level2" class="hidden w-full max-w-4xl bg-slate-900/90 border border-blue-500/30 rounded-2xl p-6 neon-border flex flex-col gap-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-slate-800 pb-4">
+                <div>
+                    <span class="text-xs bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full font-digital border border-blue-500/30">TAHAP 2: DEKRIPSI MAKMAL ROBOTIK (PENDARABAN & PEMBAHAGIAN)</span>
+                    <h2 class="text-2xl font-bold font-digital text-blue-400 mt-2">KIRA MATRIKS BEKALAN KUASA</h2>
+                </div>
+                <!-- Countdown Timer L2 -->
+                <div class="flex items-center gap-3 mt-2 md:mt-0 bg-slate-950 px-4 py-2 rounded-xl border border-rose-500/30">
+                    <span class="text-rose-500 text-xl animate-pulse">⏱️</span>
+                    <span class="text-slate-400 text-sm font-digital">MASA TINGGAL: <span id="timer-l2" class="text-rose-500 font-bold text-lg">35</span>s</span>
+                </div>
+            </div>
+
+            <!-- Puzzle Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Nod A -->
+                <div class="bg-slate-950/60 p-5 rounded-xl border border-slate-800 hover:border-blue-500/30 transition flex flex-col justify-between min-h-[220px]">
+                    <div>
+                        <span class="text-xs font-digital text-blue-400 font-bold">NOD KUASA ALPHA</span>
+                        <h4 class="text-lg font-bold text-slate-200 mt-1">Pendaraban Isyarat</h4>
+                        <p id="q-node-a-text" class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Memuatkan soalan...
+                        </p>
+                        <p id="q-node-a-formula" class="text-xs text-blue-400 font-digital mt-2 font-bold"></p>
+                    </div>
+                    <div class="mt-4">
+                        <input type="number" id="l2-node-a" placeholder="Masukkan Jumlah" class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 text-center text-lg font-digital text-blue-400 py-2 rounded-lg outline-none">
+                    </div>
+                </div>
+
+                <!-- Nod B -->
+                <div class="bg-slate-950/60 p-5 rounded-xl border border-slate-800 hover:border-blue-500/30 transition flex flex-col justify-between min-h-[220px]">
+                    <div>
+                        <span class="text-xs font-digital text-blue-400 font-bold">NOD KUASA BETA</span>
+                        <h4 class="text-lg font-bold text-slate-200 mt-1">Pembahagian Beban</h4>
+                        <p id="q-node-b-text" class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Memuatkan soalan...
+                        </p>
+                        <p id="q-node-b-formula" class="text-xs text-blue-400 font-digital mt-2 font-bold"></p>
+                    </div>
+                    <div class="mt-4">
+                        <input type="number" id="l2-node-b" placeholder="Masukkan Pembahagian" class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 text-center text-lg font-digital text-blue-400 py-2 rounded-lg outline-none">
+                    </div>
+                </div>
+
+                <!-- Nod C -->
+                <div class="bg-slate-950/60 p-5 rounded-xl border border-slate-800 hover:border-blue-500/30 transition flex flex-col justify-between min-h-[220px]">
+                    <div>
+                        <span class="text-xs font-digital text-blue-400 font-bold">NOD KUASA GAMMA</span>
+                        <h4 class="text-lg font-bold text-slate-200 mt-1">Kitaran Cip Memori</h4>
+                        <p id="q-node-c-text" class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Memuatkan soalan...
+                        </p>
+                        <p id="q-node-c-formula" class="text-xs text-blue-400 font-digital mt-2 font-bold"></p>
+                    </div>
+                    <div class="mt-4">
+                        <input type="number" id="l2-node-c" placeholder="Masukkan Kitaran" class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 text-center text-lg font-digital text-blue-400 py-2 rounded-lg outline-none">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pengesahan Kod Utama -->
+            <div class="bg-slate-950 p-5 rounded-xl border border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="flex items-center gap-3">
+                    <span class="text-2xl">🔐</span>
+                    <p class="text-sm text-slate-400">Pastikan semua input di atas dikira dengan tepat bagi mengelakkan ralat kuasa komputer siber.</p>
+                </div>
+                <button onclick="verifyL2Code()" class="w-full md:w-auto px-8 py-3 bg-blue-500 hover:bg-blue-400 text-slate-950 font-bold font-digital rounded-xl transition duration-300 tracking-wider">
+                    SAHKAN MATRIX KOD
+                </button>
+            </div>
+
+            <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 flex items-center gap-4">
+                <div class="text-3xl">👦🏻</div>
+                <div>
+                    <p class="text-xs text-blue-400 font-bold uppercase tracking-wider">Aiman berkata:</p>
+                    <p id="aiman-feedback-l2" class="text-sm text-slate-300">"Sistem keselamatan ini sensitif kepada pendaraban siber! Kira perlahan-lahan ya rakan bijak."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TAHAP 3: SPACE INVADERS MATH (SUKAR - ALGEBRA ASAS) ================= -->
+        <section id="screen-level3" class="hidden w-full max-w-4xl bg-slate-900/90 border border-rose-500/30 rounded-2xl p-4 md:p-6 neon-border-red flex flex-col gap-4">
+            
+            <!-- Info Panel -->
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-slate-800 pb-3 gap-2">
+                <div>
+                    <span class="text-xs bg-rose-500/20 text-rose-400 px-3 py-1 rounded-full font-digital border border-rose-500/30">TAHAP 3: SERANGAN FIREWALL ALGEBRA</span>
+                    <h2 class="text-xl md:text-2xl font-bold font-digital text-rose-400 mt-1">TEMBAK PEPIJAT VIRUS ALGEBRA YANG BETUL!</h2>
+                </div>
+                <!-- Markah, Nyawa & Timer L3 -->
+                <div class="flex flex-wrap gap-3 items-center font-digital text-xs md:text-sm">
+                    <div class="bg-slate-950 px-3 py-1.5 rounded border border-rose-500/30 text-rose-400">
+                        PERISAI: <span id="player-lives" class="text-rose-500 font-bold">❤️❤️❤️</span>
+                    </div>
+                    <div class="bg-slate-950 px-3 py-1.5 rounded border border-emerald-500/30 text-emerald-400">
+                        MISI: <span id="game-score">0 / 4</span>
+                    </div>
+                    <div class="bg-slate-950 px-3 py-1.5 rounded border border-rose-500/30 text-rose-400">
+                        ⏱️ MASA: <span id="timer-l3" class="text-rose-500 font-bold">35</span>s
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Persoalan Matematik Space Invaders -->
+            <div class="bg-slate-950 p-4 rounded-xl border border-rose-500/20 text-center relative overflow-hidden">
+                <p class="text-xs text-slate-400 uppercase font-digital tracking-widest">Kira Nilai Pemboleh Ubah Untuk Mengunci Sasaran:</p>
+                <h3 id="invader-math-question" class="text-2xl md:text-3xl font-bold font-digital text-rose-400 my-2 neon-text-cyan">SILA MULAKAN...</h3>
+                <p class="text-xs text-slate-400 font-digital text-rose-300">Perhatian: Semua kapal virus dicorakkan dalam warna seragam! Anda mesti mengira dengan tepat sebelum menembak!</p>
+            </div>
+
+            <!-- Area Canvas Space Invaders -->
+            <div class="relative w-full overflow-hidden bg-slate-950 rounded-xl border-2 border-slate-800 flex justify-center items-center">
+                <canvas id="invadersCanvas" width="800" height="420" class="max-w-full block bg-slate-950"></canvas>
+            </div>
+
+            <!-- Panel Kawalan Touch Screen (Khas untuk telefon pintar) -->
+            <div class="grid grid-cols-3 gap-2 md:hidden">
+                <button id="ctrl-left" class="bg-slate-800 active:bg-rose-500/20 py-4 rounded-xl border border-slate-700 text-2xl text-slate-300">◀ Kiri</button>
+                <button id="ctrl-shoot" class="bg-rose-600 active:bg-rose-500 py-4 rounded-xl border border-rose-500 font-bold font-digital text-lg text-white">TEMBAK 🚀</button>
+                <button id="ctrl-right" class="bg-slate-800 active:bg-rose-500/20 py-4 rounded-xl border border-slate-700 text-2xl text-slate-300">Kanan ▶</button>
+            </div>
+            
+            <p class="text-center text-xs text-slate-400 hidden md:block font-digital">
+                Gunakan kekunci <strong class="text-rose-400">Arrow Kiri / Kanan</strong> untuk bergerak, dan <strong class="text-rose-400">Spacebar</strong> untuk menembak.
+            </p>
+        </section>
+
+        <!-- ================= SCREEN KOMIK MINI AIMAN (6 PANELS ON WHOLE SCREEN) ================= -->
+        <section id="screen-comic" class="hidden w-full max-w-5xl bg-slate-900/95 border border-purple-500/50 rounded-2xl p-6 md:p-8 neon-border-purple flex flex-col gap-6 items-center">
+            <div class="text-center">
+                <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full font-digital border border-purple-500/30">KRONIKAL PEMBELAJARAN PINTAR: ERA BARU</span>
+                <!-- Pendidikan Digital Masa Hadapan ditukar sebagai tajuk besar, dan Pembelajaran Pintar tajuk kecil di bawahnya -->
+                <h2 class="text-4xl font-extrabold font-digital text-purple-400 mt-2 tracking-widest uppercase">PENDIDIKAN DIGITAL MASA HADAPAN</h2>
+                <p class="text-sm font-semibold text-slate-300 uppercase tracking-wide">Pembelajaran Pintar</p>
+                <p class="text-xs text-slate-400 max-w-xl mx-auto mt-2">Tahniah! Aiman kini bebas. Mari lihat 6 tunjang utama inovasi yang membina kecemerlangan masa hadapan kita!</p>
+            </div>
+
+            <!-- Comic Strip Grid - 6 Panels -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full mt-4">
+                
+                <!-- Panel 1: Realiti Maya (VR) -->
+                <div class="bg-slate-950/90 rounded-xl border border-purple-900/40 p-4 flex flex-col justify-between items-center text-center animate-fade-in" style="animation-delay: 0.1s;">
+                    <div class="text-5xl mb-2">🕶️🚀</div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h4 class="text-purple-300 font-bold font-digital text-sm uppercase">1. Pembelajaran Imersif VR</h4>
+                        <p class="text-xs text-slate-300 mt-1">"Meneroka ruang angkasa, dasar laut, atau sel manusia secara 3D interaktif! Sempadan bilik darjah fizikal kini runtuh."</p>
+                    </div>
+                    <span class="text-[10px] font-digital text-purple-500 mt-3 block">#PendidikanMasaHadapan</span>
+                </div>
+
+                <!-- Panel 2: Kepintaran Buatan (AI) -->
+                <div class="bg-slate-950/90 rounded-xl border border-purple-900/40 p-4 flex flex-col justify-between items-center text-center animate-fade-in" style="animation-delay: 0.2s;">
+                    <div class="text-5xl mb-2">🧠📊</div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h4 class="text-purple-300 font-bold font-digital text-sm uppercase">2. Tutor AI Peribadi</h4>
+                        <p class="text-xs text-slate-300 mt-1">"Kepintaran Buatan menyesuaikan silibus dan soalan mengikut tahap pemahaman murid. Tiada lagi yang tercicir!"</p>
+                    </div>
+                    <span class="text-[10px] font-digital text-purple-500 mt-3 block">#PembelajaranPintar</span>
+                </div>
+
+                <!-- Panel 3: Kelas Pintar IoT -->
+                <div class="bg-slate-950/90 rounded-xl border border-purple-900/40 p-4 flex flex-col justify-between items-center text-center animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="text-5xl mb-2">📡🔌</div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h4 class="text-purple-300 font-bold font-digital text-sm uppercase">3. Interkoneksi IoT</h4>
+                        <p class="text-xs text-slate-300 mt-1">"Peralatan, smartboard, dan tablet saling berhubung secara pintar untuk pengumpulan data prestasi masa nyata."</p>
+                    </div>
+                    <span class="text-[10px] font-digital text-purple-500 mt-3 block">#SmartClassroom</span>
+                </div>
+
+                <!-- Panel 4: Gamifikasi (Gamification) -->
+                <div class="bg-slate-950/90 rounded-xl border border-purple-900/40 p-4 flex flex-col justify-between items-center text-center animate-fade-in" style="animation-delay: 0.4s;">
+                    <div class="text-5xl mb-2">🎮🏆</div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h4 class="text-purple-300 font-bold font-digital text-sm uppercase">4. Gamifikasi Pembelajaran</h4>
+                        <p class="text-xs text-slate-300 mt-1">"Matematik dan sains dipelajari melalui mekanik permainan digital, mewujudkan keseronokan belajar tanpa tekanan!"</p>
+                    </div>
+                    <span class="text-[10px] font-digital text-purple-500 mt-3 block">#InovasiDigital</span>
+                </div>
+
+                <!-- Panel 5: Keselamatan Siber -->
+                <div class="bg-slate-950/90 rounded-xl border border-purple-900/40 p-4 flex flex-col justify-between items-center text-center animate-fade-in" style="animation-delay: 0.5s;">
+                    <div class="text-5xl mb-2">🛡️🌐</div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h4 class="text-purple-300 font-bold font-digital text-sm uppercase">5. Keselamatan Siber</h4>
+                        <p class="text-xs text-slate-300 mt-1">"Melindungi jejak digital, menggunakan kata laluan kebal, dan mengenali cubaan penipuan dalam talian untuk siber safe!"</p>
+                    </div>
+                    <span class="text-[10px] font-digital text-purple-500 mt-3 block">#CyberSafe</span>
+                </div>
+
+                <!-- Panel 6: Kolaborasi Global -->
+                <div class="bg-slate-950/90 rounded-xl border border-purple-900/40 p-4 flex flex-col justify-between items-center text-center animate-fade-in" style="animation-delay: 0.6s;">
+                    <div class="text-5xl mb-2">🌍🤝</div>
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h4 class="text-purple-300 font-bold font-digital text-sm uppercase">6. Kolaborasi Sempadan</h4>
+                        <p class="text-xs text-slate-300 mt-1">"Bekerjasama secara langsung dengan rakan global dari pelbagai negara, memupuk minda muhibah dan etika digital sihat."</p>
+                    </div>
+                    <span class="text-[10px] font-digital text-purple-500 mt-3 block">#GlobalCitizen</span>
+                </div>
+
+            </div>
+
+            <!-- Next to Victory screen -->
+            <button onclick="showScreen('screen-victory')" class="glow-button mt-6 px-10 py-4 bg-purple-500 hover:bg-purple-400 text-slate-950 font-bold font-digital text-lg rounded-xl transition duration-300 tracking-wider">
+                MAJU KE PENARAFAN GENIUS ➔
+            </button>
+        </section>
+
+        <!-- ================= VICTORY SCREEN ================= -->
+        <section id="screen-victory" class="hidden w-full max-w-2xl bg-slate-900/90 border border-emerald-500 rounded-2xl p-6 md:p-10 neon-border-green text-center flex flex-col items-center gap-6">
+            <div class="text-7xl animate-bounce">🎉</div>
+            <h2 class="text-3xl md:text-4xl font-black font-digital text-emerald-400 tracking-wide neon-text-green">AIMAN BEBAS & BIJAK!</h2>
+            <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+                Tahniah! Anda telah berjaya membantu Aiman menyahkod sistem keselamatan kelas maya pintar. Dengan kematangan pengiraan matematik siber anda, keselamatan sistem digital kini kembali stabil.
+            </p>
+            
+            <div class="bg-slate-950 p-6 rounded-xl border border-emerald-500/20 w-full grid grid-cols-2 gap-4 text-center">
+                <div>
+                    <span class="text-xs text-slate-400 block uppercase font-digital">Taraf Kepintaran:</span>
+                    <span class="text-lg font-bold text-emerald-400 font-digital">Siber-Genius Matematik</span>
+                </div>
+                <div>
+                    <span class="text-xs text-slate-400 block uppercase font-digital">Status Aiman:</span>
+                    <span class="text-lg font-bold text-emerald-400 font-digital">Selamat 100% 👦🏻</span>
+                </div>
+            </div>
+
+            <button onclick="resetGame()" class="glow-button w-full sm:w-auto px-10 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold font-digital text-lg rounded-xl transition duration-300 tracking-widest">
+                MAIN SEMULA 🔄
+            </button>
+        </section>
+
+        <!-- ================= GAME OVER SCREEN ================= -->
+        <section id="screen-gameover" class="hidden w-full max-w-2xl bg-slate-900/90 border border-rose-500 rounded-2xl p-6 md:p-10 neon-border-red text-center flex flex-col items-center gap-6">
+            <div class="text-7xl">💀</div>
+            <h2 class="text-3xl md:text-4xl font-black font-digital text-rose-500 tracking-wide">MISI GAGAL</h2>
+            <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+                Sistem firewall keselamatan telah dikunci sepenuhnya atau masa 35 saat telah tamat. Jangan bimbang! Sila cuba lagi dengan strategi pengiraan yang lebih pantas!
+            </p>
+
+            <button onclick="resetGame()" class="glow-button w-full sm:w-auto px-10 py-4 bg-rose-600 hover:bg-rose-500 text-white font-bold font-digital text-lg rounded-xl transition duration-300 tracking-widest">
+                CUBA LAGI 🔄
+            </button>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 bg-slate-950/80 p-4 text-center text-xs text-slate-500">
+        <p>© 2026 Inovasi Pembelajaran Pintar. Dibangunkan untuk Pendidikan Digital Masa Hadapan.</p>
+    </footer>
+
+    <!-- LOGIK JAVASCRIPT GAME -->
+    <script>
+        // WEB AUDIO API - Menjana Kesan Bunyi Retro 8-Bit & Muzik Latar Belakang "Melodi Arpeggio Arkad"
+        let audioCtx = null;
+        
+        let musicEnabled = false;
+        let bgmInterval = null;
+        let musicStep = 0;
+
+        function getAudioContext() {
+            if (!audioCtx) {
+                try {
+                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                } catch(e) {
+                    console.warn("Web Audio API tidak disokong dalam pelayar ini.", e);
+                }
+            }
+            return audioCtx;
+        }
+
+        // BGM BAHARU: Melodi Pengembaraan Arkad Retro Arpeggio (Upbeat 8-Bit Arpeggiator)
+        function startBGM() {
+            const ctxAudio = getAudioContext();
+            if (!ctxAudio || bgmInterval) return;
+            
+            // Kord Pengembaraan Klasik: Am, G, F, E (Gaya game RPG/Action retro)
+            const chords = [
+                [220.00, 261.63, 329.63], // Am (A3, C4, E4)
+                [196.00, 246.94, 293.66], // G (G3, B3, D4)
+                [174.61, 220.00, 261.63], // F (F3, A3, C4)
+                [164.81, 207.65, 246.94]  // E (E3, G#3, B3)
+            ];
+            
+            // Bassline yang melantun bertenaga
+            const bassNotes = [110.00, 110.00, 98.00, 98.00, 87.31, 87.31, 82.41, 82.41];
+
+            bgmInterval = setInterval(() => {
+                if (!musicEnabled) return;
+                try {
+                    const now = ctxAudio.currentTime;
+                    const chordIndex = Math.floor(musicStep / 8) % chords.length;
+                    const chord = chords[chordIndex];
+                    
+                    // 1. ARPEGGIO MELODI PANTASTIK (Square wave 8-bit tulen)
+                    // Mengambil satu demi satu nota daripada kord aktif mengikut langkah bit semasa
+                    const noteFreq = chord[musicStep % chord.length];
+                    const oscLead = ctxAudio.createOscillator();
+                    const gainLead = ctxAudio.createGain();
+                    
+                    oscLead.type = 'square';
+                    oscLead.frequency.setValueAtTime(noteFreq * 2, now); // Naiki satu oktaf supaya lebih gemerlap
+                    
+                    gainLead.gain.setValueAtTime(0.015, now);
+                    gainLead.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+                    
+                    oscLead.connect(gainLead);
+                    gainLead.connect(ctxAudio.destination);
+                    
+                    oscLead.start();
+                    oscLead.stop(now + 0.14);
+
+                    // 2. RETRO BOUNCY BASS (Gelombang Triangle Lembut)
+                    if (musicStep % 2 === 0) {
+                        const oscBass = ctxAudio.createOscillator();
+                        const gainBass = ctxAudio.createGain();
+                        
+                        oscBass.type = 'triangle';
+                        oscBass.frequency.setValueAtTime(bassNotes[musicStep % bassNotes.length], now);
+                        
+                        gainBass.gain.setValueAtTime(0.08, now);
+                        gainBass.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+                        
+                        oscBass.connect(gainBass);
+                        gainBass.connect(ctxAudio.destination);
+                        
+                        oscBass.start();
+                        oscBass.stop(now + 0.3);
+                    }
+
+                    // 3. HI-HAT CHIPTUNE RINGKAS (Bunyi desisan untuk rentak)
+                    if (musicStep % 4 === 2) {
+                        const oscNoise = ctxAudio.createOscillator();
+                        const gainNoise = ctxAudio.createGain();
+                        // Simulasi bunyi putih ringkas menggunakan frekuensi tinggi sawtooth
+                        oscNoise.type = 'sawtooth';
+                        oscNoise.frequency.setValueAtTime(8000, now);
+                        
+                        gainNoise.gain.setValueAtTime(0.008, now);
+                        gainNoise.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
+                        
+                        oscNoise.connect(gainNoise);
+                        gainNoise.connect(ctxAudio.destination);
+                        
+                        oscNoise.start();
+                        oscNoise.stop(now + 0.06);
+                    }
+
+                    musicStep++;
+                } catch (e) {
+                    console.log("Ralat BGM Audio:", e);
+                }
+            }, 150); // Tempo arpeggio 16th-note siber yang sangat rancak dan pantas (setiap 150ms)!
+        }
+
+        function toggleMusic() {
+            const ctxAudio = getAudioContext();
+            if (ctxAudio) {
+                ctxAudio.resume();
+            }
+            musicEnabled = !musicEnabled;
+            const btn = document.getElementById('btn-music');
+            const icon = document.getElementById('music-icon');
+            const text = document.getElementById('music-text');
+
+            if (musicEnabled) {
+                if (icon) icon.innerText = '🔊';
+                if (text) text.innerText = 'TUTUP MUZIK';
+                if (btn) btn.className = "px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white border border-emerald-500 text-xs font-digital flex items-center gap-2 transition duration-300";
+                startBGM();
+            } else {
+                if (icon) icon.innerText = '🔇';
+                if (text) text.innerText = 'PASANG MUZIK';
+                if (btn) btn.className = "px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-digital flex items-center gap-2 transition duration-300";
+            }
+        }
+        
+        function playSound(type) {
+            const ctxAudio = getAudioContext();
+            if (!ctxAudio) return;
+            try {
+                const osc = ctxAudio.createOscillator();
+                const gain = ctxAudio.createGain();
+                osc.connect(gain);
+                gain.connect(ctxAudio.destination);
+
+                if (type === 'shoot') {
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(440, ctxAudio.currentTime);
+                    osc.frequency.exponentialRampToValueAtTime(100, ctxAudio.currentTime + 0.15);
+                    gain.gain.setValueAtTime(0.05, ctxAudio.currentTime);
+                    gain.gain.linearRampToValueAtTime(0.005, ctxAudio.currentTime + 0.15);
+                    osc.start();
+                    osc.stop(ctxAudio.currentTime + 0.15);
+                } else if (type === 'explosion') {
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(150, ctxAudio.currentTime);
+                    osc.frequency.exponentialRampToValueAtTime(10, ctxAudio.currentTime + 0.3);
+                    gain.gain.setValueAtTime(0.15, ctxAudio.currentTime);
+                    gain.gain.linearRampToValueAtTime(0.005, ctxAudio.currentTime + 0.3);
+                    osc.start();
+                    osc.stop(ctxAudio.currentTime + 0.3);
+                } else if (type === 'correct') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(330, ctxAudio.currentTime);
+                    osc.frequency.setValueAtTime(660, ctxAudio.currentTime + 0.1);
+                    gain.gain.setValueAtTime(0.1, ctxAudio.currentTime);
+                    gain.gain.linearRampToValueAtTime(0.005, ctxAudio.currentTime + 0.25);
+                    osc.start();
+                    osc.stop(ctxAudio.currentTime + 0.25);
+                } else if (type === 'error') {
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(120, ctxAudio.currentTime);
+                    osc.frequency.setValueAtTime(80, ctxAudio.currentTime + 0.15);
+                    gain.gain.setValueAtTime(0.15, ctxAudio.currentTime);
+                    gain.gain.linearRampToValueAtTime(0.005, ctxAudio.currentTime + 0.3);
+                    osc.start();
+                    osc.stop(ctxAudio.currentTime + 0.3);
+                } else if (type === 'win') {
+                    osc.type = 'triangle';
+                    const now = ctxAudio.currentTime;
+                    osc.frequency.setValueAtTime(261.63, now); // C
+                    osc.frequency.setValueAtTime(329.63, now + 0.1); // E
+                    osc.frequency.setValueAtTime(392.00, now + 0.2); // G
+                    osc.frequency.setValueAtTime(523.25, now + 0.3); // C5
+                    gain.gain.setValueAtTime(0.1, now);
+                    gain.gain.linearRampToValueAtTime(0.005, now + 0.5);
+                    osc.start();
+                    osc.stop(now + 0.5);
+                }
+            } catch(e) {}
+        }
+
+        // --- SISTEM KEADAAN GAME (GAME STATE) ---
+        let currentLevel = 1;
+        
+        // Pangkalan Data Tahap 1 (Tambah & Tolak) - Diisi Secara Dinamik
+        let l1Solved = { s1: false, s2: false, s3: false };
+        let l1Answers = { s1: 0, s2: 0, s3: 0 };
+        let l1SelectedCard = null;
+
+        // Pangkalan Data Tahap 2 (Kunci Jawapan - Darab & Bahagi) - Diisi Secara Dinamik
+        let l2Answers = { a: 0, b: 0, c: 0 };
+
+        // Sistem Pemasa Keselamatan (35 Saat Had Masa)
+        let stageTimer = 35;
+        let timerInterval = null;
+
+        // UI Transition Helper
+        function showScreen(screenId) {
+            const screens = ['screen-intro', 'screen-level1', 'screen-level2', 'screen-level3', 'screen-comic', 'screen-victory', 'screen-gameover'];
+            screens.forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    if (id === screenId) {
+                        element.classList.remove('hidden');
+                    } else {
+                        element.classList.add('hidden');
+                    }
+                }
+            });
+
+            // Kemas kini indikator progres navigasi atas
+            const badgeL1 = document.getElementById('badge-l1');
+            const badgeL2 = document.getElementById('badge-l2');
+            const badgeL3 = document.getElementById('badge-l3');
+
+            if (badgeL1 && badgeL2 && badgeL3) {
+                badgeL1.className = "px-2 py-0.5 md:px-3 md:py-1 rounded font-digital text-xs md:text-sm";
+                badgeL2.className = "px-2 py-0.5 md:px-3 md:py-1 rounded font-digital text-xs md:text-sm";
+                badgeL3.className = "px-2 py-0.5 md:px-3 md:py-1 rounded font-digital text-xs md:text-sm";
+
+                if (screenId === 'screen-level1') {
+                    badgeL1.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-digital text-xs md:text-sm";
+                    badgeL2.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-707 font-digital text-xs md:text-sm";
+                    badgeL3.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-709 font-digital text-xs md:text-sm";
+                } else if (screenId === 'screen-level2') {
+                    badgeL1.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-emerald-950 text-emerald-600 border border-emerald-900 font-digital text-xs md:text-sm";
+                    badgeL2.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-blue-500/20 text-blue-400 border border-blue-500/30 font-digital text-xs md:text-sm";
+                    badgeL3.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-709 font-digital text-xs md:text-sm";
+                } else if (screenId === 'screen-level3' || screenId === 'screen-comic') {
+                    badgeL1.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-emerald-950 text-emerald-600 border border-emerald-900 font-digital text-xs md:text-sm";
+                    badgeL2.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-blue-950 text-blue-600 border border-blue-900 font-digital text-xs md:text-sm";
+                    badgeL3.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-rose-500/20 text-rose-400 border border-rose-500/30 font-digital text-xs md:text-sm";
+                } else {
+                    badgeL1.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-705 font-digital text-xs md:text-sm";
+                    badgeL2.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-707 font-digital text-xs md:text-sm";
+                    badgeL3.className = "px-2 py-0.5 md:px-3 md:py-1 rounded bg-slate-800 text-slate-500 border border-slate-709 font-digital text-xs md:text-sm";
+                }
+            }
+        }
+
+        function startStageTimer(onTimeUp) {
+            clearInterval(timerInterval);
+            stageTimer = 35; // Had masa dinaik taraf ke 35 saat
+            updateTimerUI();
+            
+            timerInterval = setInterval(() => {
+                stageTimer--;
+                updateTimerUI();
+                if (stageTimer <= 0) {
+                    clearInterval(timerInterval);
+                    playSound('error');
+                    onTimeUp();
+                }
+            }, 1000);
+        }
+
+        function updateTimerUI() {
+            const t1 = document.getElementById('timer-l1');
+            const t2 = document.getElementById('timer-l2');
+            const t3 = document.getElementById('timer-l3');
+            if (t1) t1.innerText = stageTimer;
+            if (t2) t2.innerText = stageTimer;
+            if (t3) t3.innerText = stageTimer;
+        }
+
+        function stopStageTimer() {
+            clearInterval(timerInterval);
+        }
+
+        function triggerTimeUpFailure() {
+            stopStageTimer();
+            isL3Active = false;
+            showScreen('screen-gameover');
+        }
+
+        // Helper untuk menjana integer rawak dalam julat [min, max]
+        function getRandomInt(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+
+        // ================= PENJANA SOALAN RAWAK TAHAP 1 =================
+        function generateL1Questions() {
+            l1Solved = { s1: false, s2: false, s3: false };
+            l1SelectedCard = null;
+
+            // Soket 1: Penambahan
+            const a1 = getRandomInt(100, 200);
+            const b1 = getRandomInt(20, 80);
+            l1Answers.s1 = a1 + b1;
+            document.getElementById('formula-s1').innerText = `${a1} + ${b1} = ?`;
+
+            // Soket 2: Penolakan
+            const a2 = getRandomInt(200, 350);
+            const b2 = getRandomInt(40, 150);
+            l1Answers.s2 = a2 - b2;
+            document.getElementById('formula-s2').innerText = `${a2} - ${b2} = ?`;
+
+            // Soket 3: Penambahan Luas
+            const a3 = getRandomInt(300, 450);
+            const b3 = getRandomInt(50, 150);
+            l1Answers.s3 = a3 + b3;
+            document.getElementById('formula-s3').innerText = `${a3} + ${b3} = ?`;
+
+            // Dapatkan kad jawapan dan rawakkannya (shuffle)
+            const correctAnswers = [l1Answers.s1, l1Answers.s2, l1Answers.s3];
+            const shuffledAnswers = [...correctAnswers].sort(() => Math.random() - 0.5);
+
+            // Bina Butang Kad Jawapan dalam HTML secara dinamik
+            const cardsContainer = document.getElementById('l1-cards-container');
+            if (cardsContainer) {
+                cardsContainer.innerHTML = ''; // Kosongkan kad lama
+                shuffledAnswers.forEach(val => {
+                    const btn = document.createElement('button');
+                    btn.id = `card-${val}`;
+                    btn.className = "p-4 bg-slate-900 hover:bg-emerald-950/40 border border-slate-700 hover:border-emerald-500/50 rounded-lg text-xl font-bold font-digital text-emerald-400 transition";
+                    btn.innerText = val;
+                    btn.onclick = () => selectAnswerCard(val);
+                    cardsContainer.appendChild(btn);
+                });
+            }
+
+            // Set semula status teks UI
+            document.getElementById('selected-card-display').innerText = 'TIADA';
+            document.getElementById('val-s1').innerText = 'KOSONG';
+            document.getElementById('val-s1').className = 'px-4 py-1.5 bg-slate-900 border border-slate-800 text-slate-500 rounded-lg font-digital';
+            document.getElementById('icon-s1').innerText = '⚪';
+
+            document.getElementById('val-s2').innerText = 'KOSONG';
+            document.getElementById('val-s2').className = 'px-4 py-1.5 bg-slate-900 border border-slate-800 text-slate-500 rounded-lg font-digital';
+            document.getElementById('icon-s2').innerText = '⚪';
+
+            document.getElementById('val-s3').innerText = 'KOSONG';
+            document.getElementById('val-s3').className = 'px-4 py-1.5 bg-slate-900 border border-slate-800 text-slate-500 rounded-lg font-digital';
+            document.getElementById('icon-s3').innerText = '⚪';
+
+            const nextBtn = document.getElementById('btn-next-l2');
+            if (nextBtn) {
+                nextBtn.disabled = true;
+                nextBtn.className = 'w-full py-4 bg-slate-800 text-slate-500 font-digital font-bold rounded-xl cursor-not-allowed transition duration-300';
+                nextBtn.innerText = 'PINTU TAHAP 1 TERKUNCI (0/3)';
+            }
+
+            // Mula Pemasa Tahap 1 (35 saat)
+            startStageTimer(triggerTimeUpFailure);
+        }
+
+        // ================= PENJANA SOALAN RAWAK TAHAP 2 =================
+        function generateL2Questions() {
+            // Nod A: Pendaraban
+            const multA1 = getRandomInt(11, 15);
+            const multA2 = getRandomInt(6, 9);
+            l2Answers.a = multA1 * multA2;
+            document.getElementById('q-node-a-text').innerText = `Setiap pod pembelajaran pintar memerlukan ${multA1} kiloray data. Jika terdapat ${multA2} buah pod pembelajaran, berapakah jumlah data yang diperlukan?`;
+            document.getElementById('q-node-a-formula').innerText = `(${multA1} × ${multA2} = ?)`;
+
+            // Nod B: Pembahagian (Jawapan bulat pasti terhasil)
+            const divB_Ans = getRandomInt(10, 18);
+            const divB_Divisor = getRandomInt(12, 16);
+            const divB_Dividend = divB_Ans * divB_Divisor;
+            l2Answers.b = divB_Ans;
+            document.getElementById('q-node-b-text').innerText = `Sebanyak ${divB_Dividend} robot pintar hendak diagihkan secara sama rata ke dalam ${divB_Divisor} buah kelas VR. Berapa robotkah yang diperoleh setiap kelas?`;
+            document.getElementById('q-node-b-formula').innerText = `(${divB_Dividend} ÷ ${divB_Divisor} = ?)`;
+
+            // Nod C: Pendaraban Cip
+            const multC1 = getRandomInt(8, 14);
+            const multC2 = getRandomInt(10, 13);
+            l2Answers.c = multC1 * multC2;
+            document.getElementById('q-node-c-text').innerText = `Sistem keselamatan melakukan ${multC1} kali kitaran pengesahan memori siber. Setiap kitaran memproses ${multC2} blok data. Berapa blok datakah kesemuanya?`;
+            document.getElementById('q-node-c-formula').innerText = `(${multC1} × ${multC2} = ?)`;
+
+            // Bersihkan input
+            document.getElementById('l2-node-a').value = '';
+            document.getElementById('l2-node-b').value = '';
+            document.getElementById('l2-node-c').value = '';
+
+            // Mula Pemasa Tahap 2 (35 saat)
+            startStageTimer(triggerTimeUpFailure);
+        }
+
+        // ================= PENJANA SOALAN RAWAK TAHAP 3 =================
+        let l3QuestionsPool = [];
+
+        function generateL3Questions() {
+            l3QuestionsPool = [];
+            
+            // Format 1: mx + c = d (Cari x)
+            const xVal = getRandomInt(3, 8);
+            const m1 = getRandomInt(2, 5);
+            const c1 = getRandomInt(2, 10);
+            const d1 = m1 * xVal + c1;
+            l3QuestionsPool.push({
+                q: `Cari x:  ${m1}x + ${c1} = ${d1}`,
+                ans: xVal,
+                wrong: [xVal + getRandomInt(2, 4), Math.max(1, xVal - getRandomInt(1, 2))]
+            });
+
+            // Format 2: my - c = d (Cari y)
+            const yVal = getRandomInt(3, 8);
+            const m2 = getRandomInt(2, 5);
+            const c2 = getRandomInt(2, 10);
+            const d2 = m2 * yVal - c2;
+            l3QuestionsPool.push({
+                q: `Cari y:  ${m2}y - ${c2} = ${d2}`,
+                ans: yVal,
+                wrong: [yVal + getRandomInt(1, 3), Math.max(1, yVal - getRandomInt(1, 2))]
+            });
+
+            // Format 3: z/m + c = d (Cari z)
+            const z_m = getRandomInt(3, 5);
+            const z_c = getRandomInt(2, 6);
+            const z_d = getRandomInt(8, 13);
+            const zVal = z_m * (z_d - z_c);
+            l3QuestionsPool.push({
+                q: `Cari z:  z/${z_m} + ${z_c} = ${z_d}`,
+                ans: zVal,
+                wrong: [zVal + z_m * getRandomInt(1, 2), Math.max(z_m, zVal - z_m * getRandomInt(1, 2))]
+            });
+
+            // Format 4: ma - c = d (Cari a)
+            const aVal = getRandomInt(4, 9);
+            const m4 = getRandomInt(2, 5);
+            const c4 = getRandomInt(1, 9);
+            const d4 = m4 * aVal - c4;
+            l3QuestionsPool.push({
+                q: `Cari a:  ${m4}a - ${c4} = ${d4}`,
+                ans: aVal,
+                wrong: [aVal + getRandomInt(2, 3), Math.max(1, aVal - getRandomInt(1, 2))]
+            });
+        }
+
+        // Mula Permainan
+        function startGame() {
+            const ctxAudio = getAudioContext();
+            if (ctxAudio) {
+                ctxAudio.resume();
+            }
+            generateL1Questions(); // Jana soalan rawak Tahap 1
+            showScreen('screen-level1');
+        }
+
+        // Reset Permainan (Dipanggil selepas kalah atau menang)
+        function resetGame() {
+            currentLevel = 1;
+            stopStageTimer();
+            l1Solved = { s1: false, s2: false, s3: false };
+            l1SelectedCard = null;
+            
+            // Set semula UI ke intro
+            document.getElementById('selected-card-display').innerText = 'TIADA';
+            document.getElementById('aiman-feedback-l1').innerText = '"Pilih satu nombor di atas dahulu, kemudian klik palam soket di sebelah kiri untuk memasangnya!"';
+            document.getElementById('aiman-feedback-l2').innerText = '"Sistem keselamatan ini sensitif kepada pendaraban siber! Kira perlahan-lahan ya rakan bijak."';
+
+            // Set semula parameter Space Invaders
+            l3GameWon = false;
+            l3WavesCleared = 0;
+            playerHealth = 3;
+
+            // Kosongkan soalan lama supaya soalan baru segar dijanakan ketika butang "Mulakan" ditekan
+            l3QuestionsPool = [];
+            l2Answers = { a: 0, b: 0, c: 0 };
+            l1Answers = { s1: 0, s2: 0, s3: 0 };
+
+            showScreen('screen-intro');
+        }
+
+        // ================= TAHAP 1 JAVASCRIPT (TAMBAH & TOLAK) =================
+
+        function selectAnswerCard(val) {
+            playSound('shoot');
+            l1SelectedCard = val;
+            document.getElementById('selected-card-display').innerText = val;
+            document.getElementById('aiman-feedback-l1').innerText = `"Bagus! Nilai ${val} sedia dipasang. Sekarang, klik pada salah satu soket persamaan di sebelah kiri."`;
+        }
+
+        function connectToSocket(socketId) {
+            if (l1SelectedCard === null) {
+                playSound('error');
+                document.getElementById('aiman-feedback-l1').innerText = `"Sila pilih kad jawapan di sebelah kanan terlebih dahulu!"`;
+                return;
+            }
+
+            if (l1Solved[socketId]) {
+                playSound('error');
+                document.getElementById('aiman-feedback-l1').innerText = `"Soket ini telah pun berjaya disambungkan!"`;
+                return;
+            }
+
+            const expectedAnswer = l1Answers[socketId];
+
+            if (l1SelectedCard === expectedAnswer) {
+                playSound('correct');
+                l1Solved[socketId] = true;
+                
+                // Kemas kini UI Soket
+                const socketLabel = document.getElementById(`val-${socketId}`);
+                if (socketLabel) {
+                    socketLabel.innerText = l1SelectedCard;
+                    socketLabel.className = 'px-4 py-1.5 bg-emerald-500/20 border border-emerald-500 text-emerald-400 rounded-lg font-digital font-bold';
+                }
+                
+                const socketIcon = document.getElementById(`icon-${socketId}`);
+                if (socketIcon) socketIcon.innerText = '🟢';
+
+                // Matikan butang kad yang digunakan
+                const usedCard = document.getElementById(`card-${l1SelectedCard}`);
+                if (usedCard) {
+                    usedCard.disabled = true;
+                    usedCard.className = 'p-4 bg-slate-950 border border-slate-800 rounded-lg text-xl font-bold font-digital text-slate-700 cursor-not-allowed';
+                }
+
+                l1SelectedCard = null;
+                document.getElementById('selected-card-display').innerText = 'TIADA';
+                document.getElementById('aiman-feedback-l1').innerText = `"Hebat! Rangkaian soket ${socketId.toUpperCase()} berjaya disambung dan dinyahkod!"`;
+
+                // Periksa jika semua telah dinyahkod
+                const solvedCount = Object.values(l1Solved).filter(v => v).length;
+                const nextBtn = document.getElementById('btn-
